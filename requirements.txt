@@ -1,0 +1,27 @@
+# Core LLM & LangChain
+langchain
+langchain-groq
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# LangGraph
+langgraph
+
+# LangSmith
+langsmith
+
+# Vector Store
+faiss-cpu
+
+# Embedding (HuggingFace - gratis)
+sentence-transformers
+
+# PDF Processing
+pypdf
+
+# UI
+streamlit
+
+# Environment
+python-dotenv

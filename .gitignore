@@ -1,0 +1,36 @@
+# Virtual Environment
+venv/
+
+# Environment variables (API keys)
+.env
+venv/
+__pycache__/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Upload folder (file PDF sementara)
+data/uploads/
+
+# Vector store (hasil embedding, ukuran besar)
+data/vectorstore/
+
+# Model cache HuggingFace (ukuran sangat besar)
+.cache/
+*.bin
+*.pt
+*.dll
+*.so
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Mac
+.DS_Store.env
